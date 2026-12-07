@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Blues &amp; Pinks, Jayanagar</title>
+  <meta name="description" content="Browse the shelves at Blues & Pinks: kids' clothing, baby care, feeding essentials and nursery furniture in Jayanagar 3rd Block, Bengaluru.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="wordmark" href="index.html">Blues <em>&amp;</em> Pinks</a>
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn pink" href="contact.html">Plan a visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Catalogue</span>
+      <h1>On our shelves</h1>
+      <p>A sample of what we stock, with typical prices. Stock and prices change with the season &mdash; call the shop if you're after something specific.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="clothing">Clothing</button>
+        <button class="filter-btn" data-filter="bedding">Bedding</button>
+        <button class="filter-btn" data-filter="care">Baby Care</button>
+        <button class="filter-btn" data-filter="feeding">Feeding</button>
+        <button class="filter-btn" data-filter="furniture">Furniture &amp; Gear</button>
+        <div class="search-box">
+          <input type="text" id="productSearch" placeholder="Search products..." aria-label="Search products">
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <!-- CLOTHING -->
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t1">&#128118;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Clothing</span>
+            <h3>Cotton Romper</h3>
+            <p>Soft snap-button rompers for newborns, 0&ndash;12 months.</p>
+            <div class="product-price">&#8377;349</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t2">&#128507;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Clothing</span>
+            <h3>Jhabla &amp; Nappy Set</h3>
+            <p>First outfits in mulmul cotton, gentle on newborn skin.</p>
+            <div class="product-price">&#8377;299</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t3">&#128086;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Clothing</span>
+            <h3>Baba Suit (2-piece)</h3>
+            <p>Two-piece cotton sets for infants, sized month by month to age 2.</p>
+            <div class="product-price">&#8377;449</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t4">&#128087;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Clothing</span>
+            <h3>Everyday Cotton Frock</h3>
+            <p>Easy-wash frocks for play, outings and everything between.</p>
+            <div class="product-price">&#8377;599</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t1">&#128081;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Clothing</span>
+            <h3>Party Dress</h3>
+            <p>Birthdays and functions, ages 2&ndash;8.</p>
+            <div class="product-price">&#8377;1,299</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t2">&#128085;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Clothing</span>
+            <h3>Printed T-Shirt</h3>
+            <p>Play-friendly tees that survive the washing machine.</p>
+            <div class="product-price">&#8377;349</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t3">&#128086;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Clothing</span>
+            <h3>Shorts &amp; Track Pants</h3>
+            <p>Stretchy waistbands, rough-and-tumble fabric, ages 2&ndash;12.</p>
+            <div class="product-price">&#8377;399</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t4">&#127769;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Clothing</span>
+            <h3>Night Suit</h3>
+            <p>Breathable pyjama sets for ages 2&ndash;12.</p>
+            <div class="product-price">&#8377;549</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <div class="product-thumb t1">&#129703;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Clothing</span>
+            <h3>Festive Kurta Set</h3>
+            <p>Kurta sets and party shirts for weddings and festivals.</p>
+            <div class="product-price">&#8377;899</div>
+          </div>
+        </div>
+
+        <!-- BEDDING -->
+        <div class="product-card" data-category="bedding">
+          <div class="product-thumb t2">&#128704;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Bedding</span>
+            <h3>Hooded Towel</h3>
+            <p>Soft hooded wraps for after-bath wiggles.</p>
+            <div class="product-price">&#8377;399</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="bedding">
+          <div class="product-thumb t3">&#129659;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Bedding</span>
+            <h3>Baby Blanket</h3>
+            <p>Light blankets and wraps sized for Bengaluru weather.</p>
+            <div class="product-price">&#8377;649</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="bedding">
+          <div class="product-thumb t4">&#128567;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Bedding</span>
+            <h3>Mosquito Net (Cot-size)</h3>
+            <p>Foldable nets that fit standard cots and cradles.</p>
+            <div class="product-price">&#8377;499</div>
+          </div>
+        </div>
+
+        <!-- BABY CARE -->
+        <div class="product-card" data-category="care">
+          <div class="product-thumb t1">&#129532;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Baby Care</span>
+            <h3>Gentle Baby Soap</h3>
+            <p>Mild, tear-free bars for sensitive newborn skin.</p>
+            <div class="product-price">&#8377;149</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="care">
+          <div class="product-thumb t2">&#129534;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Baby Care</span>
+            <h3>Baby Shampoo</h3>
+            <p>No-tears formula for daily hair washes.</p>
+            <div class="product-price">&#8377;199</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="care">
+          <div class="product-thumb t3">&#129524;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Baby Care</span>
+            <h3>Lotion &amp; Massage Oil Combo</h3>
+            <p>Daily moisturiser plus massage oil in one pack.</p>
+            <div class="product-price">&#8377;349</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="care">
+          <div class="product-thumb t4">&#127782;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Baby Care</span>
+            <h3>Baby Powder &amp; Cream Set</h3>
+            <p>Rash cream and powder, the changing-table staples.</p>
+            <div class="product-price">&#8377;279</div>
+          </div>
+        </div>
+
+        <!-- FEEDING -->
+        <div class="product-card" data-category="feeding">
+          <div class="product-thumb t1">&#129380;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Feeding</span>
+            <h3>Feeding Bottle</h3>
+            <p>Anti-colic bottles in 150 ml and 250 ml.</p>
+            <div class="product-price">&#8377;249</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="feeding">
+          <div class="product-thumb t2">&#129371;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Feeding</span>
+            <h3>Sipper Cup</h3>
+            <p>Spill-proof sippers for the bottle-to-cup switch.</p>
+            <div class="product-price">&#8377;199</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="feeding">
+          <div class="product-thumb t3">&#129529;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Feeding</span>
+            <h3>Bibs (Pack of 3)</h3>
+            <p>Waterproof-backed bibs with easy velcro.</p>
+            <div class="product-price">&#8377;249</div>
+          </div>
+        </div>
+
+        <!-- FURNITURE & GEAR -->
+        <div class="product-card" data-category="furniture">
+          <div class="product-thumb t4">&#128716;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Furniture &amp; Gear</span>
+            <h3>Wooden Cot</h3>
+            <p>Sturdy cots with adjustable base height.</p>
+            <div class="product-price">&#8377;6,999</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="furniture">
+          <div class="product-thumb t1">&#128737;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Furniture &amp; Gear</span>
+            <h3>Baby Cradle</h3>
+            <p>Traditional-style cradles with a gentle swing.</p>
+            <div class="product-price">&#8377;2,499</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="furniture">
+          <div class="product-thumb t2">&#128664;</div>
+          <div class="product-body">
+            <span class="product-tag pink">Furniture &amp; Gear</span>
+            <h3>Walker</h3>
+            <p>Height-adjustable walkers with a wide, stable base.</p>
+            <div class="product-price">&#8377;1,499</div>
+          </div>
+        </div>
+        <div class="product-card" data-category="furniture">
+          <div class="product-thumb t3">&#128746;</div>
+          <div class="product-body">
+            <span class="product-tag blue">Furniture &amp; Gear</span>
+            <h3>Stroller</h3>
+            <p>Fold-flat strollers for city footpaths and malls.</p>
+            <div class="product-price">&#8377;3,499</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="no-results" id="noResults">Nothing matches that search &mdash; try a shorter word, or call the shop and ask.</div>
+
+      <p class="catalogue-note">Prices are indicative and change with season and stock. This catalogue is a sample, not the full inventory.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>Don't see it here?</h2>
+        <p>The shop stocks far more than fits on one page. Call and ask &mdash; we'll tell you in a minute if we have it.</p>
+        <a class="btn" href="contact.html">Contact the shop</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-mark">Blues <em>&amp;</em> Pinks</div>
+          <p>Kids' clothing, baby care and nursery essentials in Jayanagar 3rd Block, Bengaluru, since 2000.</p>
+        </div>
+        <div>
+          <h4>Visit us</h4>
+          <p>No. 68, 69/31 &amp; 32, 27th Cross,<br>8th F Main Road, Jayanagar 3rd Block,<br>Bengaluru - 560011</p>
+          <p style="margin-top:8px;">Open daily, 10:30 am - 9:00 pm</p>
+        </div>
+        <div>
+          <h4>Talk to us</h4>
+          <p><a href="tel:+918045268473">080-4206 8473</a><br>
+             <a href="tel:+919845315940">+91 98453 15940</a><br>
+             <a href="mailto:bluesnpinks@aol.in">bluesnpinks@aol.in</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Blues &amp; Pinks, Jayanagar.</span>
+        <span>Student web development project &mdash; not the shop's official website.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
