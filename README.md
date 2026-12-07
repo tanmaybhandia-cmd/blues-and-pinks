@@ -1,24 +1,21 @@
 # Blues & Pinks - Website
 
-A website for Blues & Pinks, a kids' clothing and baby care shop in Jayanagar 3rd Block, Bengaluru.
+A website for Blues & Pinks, a kids' clothing and baby care shop in Jayanagar 3rd Block, Bengaluru, for ages 0 to 14.
 
 ## Pages
 
-- `index.html` - Home: hero, shop categories, story, visit CTA
-- `about.html` - About: how the shop works and why parents shop there
-- `products.html` - Product catalogue with category filters and search
-- `contact.html` - Shop details, enquiry form (front-end demo), map
+- `index.html` - Home: hero, shop aisles, story, visit CTA
+- `about.html` - About: journey, how the shop works, what's in store
+- `products.html` - Product catalogue with photos, category filters and search
+- `contact.html` - Shop details, WhatsApp, Google Maps, enquiry form (front-end demo), map
 
 ## Tech
 
-- Plain HTML, CSS and JavaScript - no frameworks
-- `style.css` - all styles, custom properties for the blue/pink palette
-- `script.js` - mobile menu, scroll reveal, catalogue filter/search, demo form
-- Fonts: Fraunces + Nunito via Google Fonts
-
-## Running it
-
-Open `index.html` in a browser, or serve the folder with any static server.
+- Plain HTML, CSS and JavaScript, no frameworks
+- `style.css` - all styles
+- `script.js` - menu, scroll effects, catalogue filter/search, demo form
+- Fonts: Fraunces, Nunito and Caveat via Google Fonts
+- Product photos are free stock photos from Pexels
 
 Live site: https://tanmaybhandia-cmd.github.io/blues-and-pinks/
 
