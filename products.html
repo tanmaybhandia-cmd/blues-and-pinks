@@ -4,14 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products | Blues &amp; Pinks, Jayanagar</title>
-  <meta name="description" content="Browse the shelves at Blues & Pinks: kids' clothing, baby care, feeding essentials and nursery furniture in Jayanagar 3rd Block, Bengaluru.">
+  <meta name="description" content="Browse the shelves at Blues &amp; Pinks: kids' clothing, baby care, feeding essentials and nursery furniture in Jayanagar 3rd Block, Bengaluru.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="progress" id="progress"></div>
 
   <header class="site-header">
     <nav class="nav">
@@ -22,22 +23,25 @@
         <li><a href="about.html">About</a></li>
         <li><a href="products.html" class="active">Products</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a class="btn pink" href="contact.html">Plan a visit</a></li>
+        <li><a class="btn wa" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20I%20have%20a%20question%20about%20a%20product." target="_blank" rel="noopener"><span class="wa-ico">&#128172;</span> WhatsApp us</a></li>
       </ul>
     </nav>
   </header>
 
   <section class="page-hero">
+      <div class="floaties" aria-hidden="true">
+        <span class="fl f1">&#9729;</span><span class="fl f2">&#11088;</span><span class="fl f3">&#128153;</span>
+        <span class="fl f4">&#9729;</span><span class="fl f5">&#128149;</span><span class="fl f6">&#10024;</span>
+      </div>
     <div class="wrap">
-      <span class="eyebrow">Catalogue</span>
-      <h1>On our shelves</h1>
-      <p>A sample of what we stock, with typical prices, across baby clothing, kids' wear, bedding, baby care, feeding essentials and nursery furniture. This is a window into the shop, not the full inventory &mdash; the shelves hold far more, and stock and prices change with the season. Call the shop if you're after something specific.</p>
+      <span class="eyebrow pop">Catalogue</span>
+      <h1 class="pop d1">On our shelves</h1>
+      <p class="pop d2">A sample of what we stock, with typical prices, across baby clothing, kids' wear, bedding, baby care, feeding essentials and nursery furniture. This is a window into the shop, not the full inventory. The shelves hold far more, and stock and prices change with the season. Message or call the shop if you're after something specific. Photos are for illustration.</p>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-
       <div class="filter-bar">
         <button class="filter-btn active" data-filter="all">All</button>
         <button class="filter-btn" data-filter="clothing">Clothing</button>
@@ -51,229 +55,195 @@
       </div>
 
       <div class="product-grid" id="productGrid">
-
-        <!-- CLOTHING -->
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t1">&#128118;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/36709406/pexels-photo-36709406/free-photo-of-adorable-baby-in-blue-outfit-on-soft-blanket.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Cotton Romper" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Clothing</span>
             <h3>Cotton Romper</h3>
             <p>Soft snap-button rompers for newborns up to 12 months. Envelope necks and easy snaps for quick changes, in cotton that stays soft after repeated washes.</p>
-            <div class="product-price">&#8377;349</div>
+            <div class="product-foot"><div class="product-price">&#8377;349</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Cotton%20Romper%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t2">&#128507;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/4858394/pexels-photo-4858394.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Jhabla and Nappy Set" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Clothing</span>
             <h3>Jhabla &amp; Nappy Set</h3>
             <p>The classic first outfit set in mulmul cotton, gentle on newborn skin and light enough for Bengaluru afternoons. A hospital-bag staple.</p>
-            <div class="product-price">&#8377;299</div>
+            <div class="product-foot"><div class="product-price">&#8377;299</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Jhabla%20and%20Nappy%20Set%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t3">&#128086;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/34121887/pexels-photo-34121887/free-photo-of-black-and-white-striped-baby-outfit-flat-lay.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Baba Suit (2-piece)" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Clothing</span>
             <h3>Baba Suit (2-piece)</h3>
             <p>Two-piece cotton sets for infants, sized month by month up to age two, so you can buy for now rather than guessing three months ahead.</p>
-            <div class="product-price">&#8377;449</div>
+            <div class="product-foot"><div class="product-price">&#8377;449</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Baba%20Suit%202-piece%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t4">&#128087;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/32907485/pexels-photo-32907485/free-photo-of-adorable-baby-girl-in-blue-dress-holding-a-flower.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Everyday Cotton Frock" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Clothing</span>
             <h3>Everyday Cotton Frock</h3>
             <p>Easy-wash cotton frocks for play, outings and everything in between. Bright prints, comfortable fits, and fabric that doesn't mind the playground.</p>
-            <div class="product-price">&#8377;599</div>
+            <div class="product-foot"><div class="product-price">&#8377;599</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Everyday%20Cotton%20Frock%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t1">&#128081;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/36045982/pexels-photo-36045982/free-photo-of-girl-celebrating-fifth-birthday-outdoors.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Party Dress" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Clothing</span>
             <h3>Party Dress</h3>
-            <p>Party dresses for birthdays and functions, ages 2 to 8 &mdash; frills, nets and satins that look the part and still let her run around.</p>
-            <div class="product-price">&#8377;1,299</div>
+            <p>Party dresses for birthdays and functions, ages 2 to 8. Frills, nets and satins that look the part and still let her run around.</p>
+            <div class="product-foot"><div class="product-price">&#8377;1,299</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Party%20Dress%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t2">&#128085;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/28120903/pexels-photo-28120903/free-photo-of-kid-running.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Printed T-Shirt" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Clothing</span>
             <h3>Printed T-Shirt</h3>
-            <p>Play-friendly printed tees in colours that survive the washing machine. Stock up a few at a time &mdash; they get worn to shreds.</p>
-            <div class="product-price">&#8377;349</div>
+            <p>Play-friendly printed tees in colours that survive the washing machine. Stock up a few at a time, because they get worn to shreds.</p>
+            <div class="product-foot"><div class="product-price">&#8377;349</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Printed%20T-Shirt%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t3">&#128086;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/2341542/pexels-photo-2341542.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Shorts and Track Pants" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Clothing</span>
             <h3>Shorts &amp; Track Pants</h3>
             <p>Shorts and track pants with stretchy waistbands and rough-and-tumble fabric, for ages 2 to 12. Built for the park, the cycle and the floor.</p>
-            <div class="product-price">&#8377;399</div>
+            <div class="product-foot"><div class="product-price">&#8377;399</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Shorts%20and%20Track%20Pants%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t4">&#127769;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/18863554/pexels-photo-18863554/free-photo-of-child-posing-in-pyjamas.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Night Suit" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Clothing</span>
             <h3>Night Suit</h3>
-            <p>Breathable pyjama sets and night suits for ages 2 to 12 &mdash; soft prints, no scratchy labels, and room to grow.</p>
-            <div class="product-price">&#8377;549</div>
+            <p>Breathable pyjama sets and night suits for ages 2 to 12. Soft prints, no scratchy labels, and room to grow.</p>
+            <div class="product-foot"><div class="product-price">&#8377;549</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Night%20Suit%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="clothing">
-          <div class="product-thumb t1">&#129703;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/37982534/pexels-photo-37982534/free-photo-of-adorable-child-in-traditional-pakistani-attire.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Festive Kurta Set" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Clothing</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Clothing</span>
             <h3>Festive Kurta Set</h3>
-            <p>Kurta sets and party shirts for weddings, festivals and school functions &mdash; festive without being stiff, sized for toddlers through teens.</p>
-            <div class="product-price">&#8377;899</div>
+            <p>Kurta sets and party shirts for weddings, festivals and school functions. Festive without being stiff, sized for toddlers through teens.</p>
+            <div class="product-foot"><div class="product-price">&#8377;899</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Festive%20Kurta%20Set%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
-
-        <!-- BEDDING -->
         <div class="product-card" data-category="bedding">
-          <div class="product-thumb t2">&#128704;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/17516964/pexels-photo-17516964/free-photo-of-mother-holding-baby-on-orthodox-baptism-ceremony.png?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Hooded Towel" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Bedding</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Bedding</span>
             <h3>Hooded Towel</h3>
             <p>Soft hooded towels that wrap a wriggling baby up quickly after the bath, with a little hood to keep wet hair warm.</p>
-            <div class="product-price">&#8377;399</div>
+            <div class="product-foot"><div class="product-price">&#8377;399</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Hooded%20Towel%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="bedding">
-          <div class="product-thumb t3">&#129659;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/19399028/pexels-photo-19399028/free-photo-of-toddler-sleeping-in-a-bed.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Baby Blanket" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Bedding</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Bedding</span>
             <h3>Baby Blanket</h3>
-            <p>Light blankets and wraps sized for Bengaluru weather &mdash; warm enough for an air-conditioned room, light enough for the rest of the year.</p>
-            <div class="product-price">&#8377;649</div>
+            <p>Light blankets and wraps sized for Bengaluru weather. Warm enough for an air-conditioned room, light enough for the rest of the year.</p>
+            <div class="product-foot"><div class="product-price">&#8377;649</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Baby%20Blanket%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="bedding">
-          <div class="product-thumb t4">&#128567;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/5706794/pexels-photo-5706794.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Mosquito Net (Cot-size)" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Bedding</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Bedding</span>
             <h3>Mosquito Net (Cot-size)</h3>
             <p>Foldable mosquito nets that fit standard cots and cradles, for peaceful afternoons without coils or sprays near the baby.</p>
-            <div class="product-price">&#8377;499</div>
+            <div class="product-foot"><div class="product-price">&#8377;499</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Mosquito%20Net%20Cot-size%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
-
-        <!-- BABY CARE -->
         <div class="product-card" data-category="care">
-          <div class="product-thumb t1">&#129532;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/7615820/pexels-photo-7615820.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Gentle Baby Soap" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Baby Care</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Baby Care</span>
             <h3>Gentle Baby Soap</h3>
-            <p>Mild, gentle baby soaps made for sensitive newborn skin &mdash; the daily-bath basic we sell more of than almost anything else.</p>
-            <div class="product-price">&#8377;149</div>
+            <p>Mild, gentle baby soaps made for sensitive newborn skin. The daily-bath basic parents reach for first.</p>
+            <div class="product-foot"><div class="product-price">&#8377;149</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Gentle%20Baby%20Soap%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="care">
-          <div class="product-thumb t2">&#129534;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/22863909/pexels-photo-22863909/free-photo-of-woman-cleaning-baby-hair.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Baby Shampoo" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Baby Care</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Baby Care</span>
             <h3>Baby Shampoo</h3>
             <p>No-tears baby shampoos for daily hair washes, from the trusted gentle ranges parents ask for by name.</p>
-            <div class="product-price">&#8377;199</div>
+            <div class="product-foot"><div class="product-price">&#8377;199</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Baby%20Shampoo%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="care">
-          <div class="product-thumb t3">&#129524;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/20509000/pexels-photo-20509000/free-photo-of-child-sitting-in-towel-and-bathrobe.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Lotion and Massage Oil Combo" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Baby Care</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Baby Care</span>
             <h3>Lotion &amp; Massage Oil Combo</h3>
-            <p>Daily moisturiser plus massage oil in one pack &mdash; the morning massage routine is a ritual, and this covers both halves of it.</p>
-            <div class="product-price">&#8377;349</div>
+            <p>Daily moisturiser plus massage oil in one pack. The morning massage routine is a ritual, and this covers both halves of it.</p>
+            <div class="product-foot"><div class="product-price">&#8377;349</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Lotion%20and%20Massage%20Oil%20Combo%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="care">
-          <div class="product-thumb t4">&#127782;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/10994727/pexels-photo-10994727.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Baby Powder and Cream Set" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Baby Care</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Baby Care</span>
             <h3>Baby Powder &amp; Cream Set</h3>
-            <p>Rash cream and baby powder together &mdash; the changing-table staples you don't want to run out of at midnight.</p>
-            <div class="product-price">&#8377;279</div>
+            <p>Rash cream and baby powder together, the changing-table staples you don't want to run out of at midnight.</p>
+            <div class="product-foot"><div class="product-price">&#8377;279</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Baby%20Powder%20and%20Cream%20Set%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
-
-        <!-- FEEDING -->
         <div class="product-card" data-category="feeding">
-          <div class="product-thumb t1">&#129380;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/374756/pexels-photo-374756.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Feeding Bottle" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Feeding</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Feeding</span>
             <h3>Feeding Bottle</h3>
             <p>Anti-colic feeding bottles in 150 ml and 250 ml, with spare nipples available so one bottle lasts the stage.</p>
-            <div class="product-price">&#8377;249</div>
+            <div class="product-foot"><div class="product-price">&#8377;249</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Feeding%20Bottle%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="feeding">
-          <div class="product-thumb t2">&#129371;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/37877411/pexels-photo-37877411/free-photo-of-adorable-baby-drinking-from-pink-straw-cup.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Sipper Cup" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Feeding</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Feeding</span>
             <h3>Sipper Cup</h3>
-            <p>Spill-proof sipper cups for the bottle-to-cup switch &mdash; easy grips for small hands, and lids that actually stay on in the bag.</p>
-            <div class="product-price">&#8377;199</div>
+            <p>Spill-proof sipper cups for the bottle-to-cup switch. Easy grips for small hands, and lids that actually stay on in the bag.</p>
+            <div class="product-foot"><div class="product-price">&#8377;199</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Sipper%20Cup%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="feeding">
-          <div class="product-thumb t3">&#129529;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/34812241/pexels-photo-34812241/free-photo-of-adorable-baby-eating-in-high-chair-indoors.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Bibs (Pack of 3)" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Feeding</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Feeding</span>
             <h3>Bibs (Pack of 3)</h3>
-            <p>Waterproof-backed bibs with easy velcro, in a pack of three &mdash; because one is always in the wash.</p>
-            <div class="product-price">&#8377;249</div>
+            <p>Waterproof-backed bibs with easy velcro, in a pack of three, because one is always in the wash.</p>
+            <div class="product-foot"><div class="product-price">&#8377;249</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Bibs%20Pack%20of%203%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
-
-        <!-- FURNITURE & GEAR -->
         <div class="product-card" data-category="furniture">
-          <div class="product-thumb t4">&#128716;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/37185810/pexels-photo-37185810/free-photo-of-cozy-baby-nursery-with-white-crib-and-toys.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Wooden Cot" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Furniture &amp; Gear</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Furniture &amp; Gear</span>
             <h3>Wooden Cot</h3>
             <p>Sturdy wooden cots with adjustable base height, built to last through more than one child. See and check them in person at the shop.</p>
-            <div class="product-price">&#8377;6,999</div>
+            <div class="product-foot"><div class="product-price">&#8377;6,999</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Wooden%20Cot%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="furniture">
-          <div class="product-thumb t1">&#128737;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/36742361/pexels-photo-36742361/free-photo-of-peaceful-sleeping-baby-in-cozy-cradle.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Baby Cradle" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Furniture &amp; Gear</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Furniture &amp; Gear</span>
             <h3>Baby Cradle</h3>
-            <p>Traditional-style baby cradles with a gentle swing &mdash; the kind grandmothers approve of, with a modern, stable frame.</p>
-            <div class="product-price">&#8377;2,499</div>
+            <p>Traditional-style baby cradles with a gentle swing, the kind grandmothers approve of, with a modern, stable frame.</p>
+            <div class="product-foot"><div class="product-price">&#8377;2,499</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Baby%20Cradle%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="furniture">
-          <div class="product-thumb t2">&#128664;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/6624349/pexels-photo-6624349.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Walker" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag pink">Furniture &amp; Gear</span></div>
           <div class="product-body">
-            <span class="product-tag pink">Furniture &amp; Gear</span>
             <h3>Walker</h3>
             <p>Height-adjustable walkers with a wide, stable base for the wobbly first-steps months.</p>
-            <div class="product-price">&#8377;1,499</div>
+            <div class="product-foot"><div class="product-price">&#8377;1,499</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Walker%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
         <div class="product-card" data-category="furniture">
-          <div class="product-thumb t3">&#128746;</div>
+          <div class="product-photo"><img src="https://images.pexels.com/photos/15501373/pexels-photo-15501373/free-photo-of-stroller-standing-under-tree.jpeg?auto=compress&cs=tinysrgb&w=560&h=440&fit=crop" alt="Stroller" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="product-tag blue">Furniture &amp; Gear</span></div>
           <div class="product-body">
-            <span class="product-tag blue">Furniture &amp; Gear</span>
             <h3>Stroller</h3>
             <p>Fold-flat strollers that handle city footpaths and mall trips, and fit in a car boot without a fight.</p>
-            <div class="product-price">&#8377;3,499</div>
+            <div class="product-foot"><div class="product-price">&#8377;3,499</div><a class="ask" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20is%20the%20Stroller%20available%3F" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div>
         </div>
-
       </div>
 
-      <div class="no-results" id="noResults">Nothing matches that search &mdash; try a shorter word, or call the shop and ask.</div>
+      <div class="no-results" id="noResults">Nothing matches that search. Try a shorter word, or message the shop and ask.</div>
 
-      <p class="catalogue-note">Prices are indicative and change with season and stock. This catalogue is a sample, not the full inventory.</p>
+      <p class="catalogue-note">Prices are indicative and change with season and stock. This catalogue is a sample, not the full inventory. Photos are for illustration.</p>
     </div>
   </section>
 
@@ -281,7 +251,8 @@
     <div class="wrap">
       <div class="cta-band reveal">
         <h2>Don't see it here?</h2>
-        <p>The shop stocks far more than fits on one page &mdash; school accessories, socks, caps, gift sets, seasonal wear and more. Call and ask; we'll tell you in a minute if we have it, and keep it aside if you want.</p>
+        <p>The shop stocks far more than fits on one page, including school accessories, socks, caps, gift sets, seasonal wear and more. Message us and we'll tell you in a minute if we have it, and keep it aside if you want.</p>
+        <a class="btn wa" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20I%20have%20a%20question%20about%20a%20product." target="_blank" rel="noopener"><span class="wa-ico">&#128172;</span> Ask on WhatsApp</a>
         <a class="btn" href="contact.html">Contact the shop</a>
       </div>
     </div>
@@ -292,26 +263,34 @@
       <div class="footer-grid">
         <div>
           <div class="footer-mark"><img src="logo.png" alt="Blues &amp; Pinks logo" class="footer-logo"></div>
-          <p>Kids' clothing, baby care and nursery essentials in Jayanagar 3rd Block, Bengaluru, since 2000.</p>
+          <p>Kids' clothing, baby care and nursery essentials for ages 0 to 14, in Jayanagar 3rd Block, Bengaluru, since 2000.</p>
+          <p class="footer-tag">Mama &amp; Papa&rsquo;s dream come true</p>
         </div>
         <div>
           <h4>Visit us</h4>
-          <p>No. 68, 69/31 &amp; 32, 27th Cross,<br>8th F Main Road, Jayanagar 3rd Block,<br>Bengaluru - 560011</p>
-          <p style="margin-top:8px;">Open daily, 10:30 am - 9:00 pm</p>
+          <p>No. 68, 69/31 &amp; 32, 27th Cross,<br>8th F Main Road, Jayanagar 3rd Block,<br>Bengaluru 560011</p>
+          <p style="margin-top:8px;">Open daily, 10:30 am to 9:00 pm</p>
+          <p style="margin-top:8px;"><a href="https://www.google.com/maps/search/?api=1&query=Blues+and+Pinks+8th+F+Main+Road+Jayanagar+3rd+Block+Bengaluru+560011" target="_blank" rel="noopener">Open in Google Maps</a></p>
         </div>
         <div>
           <h4>Talk to us</h4>
-          <p><a href="tel:+918045268473">080-4206 8473</a><br>
+          <p><a href="tel:+918042068473">080-4206 8473</a><br>
              <a href="tel:+919845315940">+91 98453 15940</a><br>
+             <a href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20I%20have%20a%20question%20about%20a%20product." target="_blank" rel="noopener">Chat on WhatsApp</a><br>
              <a href="mailto:bluesnpinks@aol.in">bluesnpinks@aol.in</a></p>
         </div>
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 Blues &amp; Pinks, Jayanagar.</span>
-        <span></span>
+        <span>Ages 0 to 14</span>
       </div>
     </div>
   </footer>
+
+  <a class="wa-float" href="https://wa.me/919845315940?text=Hi%20Blues%20%26%20Pinks%2C%20I%20have%20a%20question%20about%20a%20product." target="_blank" rel="noopener" aria-label="Chat with Blues and Pinks on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.19 1.6 6.01L4 28l7.12-1.87a12.03 12.03 0 0 0 4.92 1.05h.01C22.7 27.18 28 21.78 28 15.15 28 8.4 22.68 3 16.04 3zm0 22.15h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-4.22 1.11 1.13-4.12-.24-.38a9.97 9.97 0 0 1-1.53-5.3c0-5.5 4.48-9.98 9.99-9.98 5.5 0 9.97 4.48 9.97 9.99 0 5.5-4.47 9.3-9.62 10.3zm5.47-7.47c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span class="wa-label">Chat on WhatsApp</span>
+  </a>
 
   <script src="script.js"></script>
 </body>
