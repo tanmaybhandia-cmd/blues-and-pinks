@@ -740,3 +740,11 @@ a.ask:hover { background: var(--wa); color: #fff; transform: translateY(-1px); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .pop, .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* layout fixes */
+.hero-art .chip { top: auto; right: auto; bottom: auto; left: auto; width: auto; height: auto; white-space: nowrap; }
+.hero-art .chip.c1 { top: 0; left: 8%; }
+.hero-art .chip.c2 { bottom: 30%; right: 0; }
+.hero-art .chip.c3 { bottom: 0; right: 16%; }
+.page-hero .tagline { margin: 6px 0 14px; }
+.hero-badges { margin-top: 28px; }
