@@ -241,3 +241,22 @@ form.contact-form .btn { justify-self: start; }
 
 /* retired decorations */
 .floaties, .tagline, .chip, .wave, .marquee, .blob, .progress, .icon-circle { display: none !important; }
+
+/* heavier scroll motion */
+html, body { overflow-x: clip; }
+.reveal { transform: translateY(120px) scale(.92); filter: blur(8px); transition: opacity 1.3s cubic-bezier(.16,1,.3,1), transform 1.4s cubic-bezier(.16,1,.3,1), filter 1.2s ease; transition-delay: var(--d, 0s); }
+.reveal.rv-left { transform: translateX(-200px) rotate(-2deg); }
+.reveal.rv-right { transform: translateX(200px) rotate(2deg); }
+.reveal.rv-fade { transform: translateY(40px) scale(.97); }
+.product-card.reveal { filter: none; transform: translateY(110px) scale(.9); }
+.reveal.visible { opacity: 1; transform: none; filter: none; }
+.rv-img { clip-path: inset(0 0 100% 0); transition: clip-path 1.6s cubic-bezier(.7,0,.2,1); transition-delay: var(--d, 0s); }
+.rv-img img { transform: scale(1.5); transition: transform 2.4s cubic-bezier(.16,1,.3,1); transition-delay: var(--d, 0s); translate: 0 var(--py, 0px); }
+.rv-img.visible img { transform: scale(1.1); }
+.rv-img.visible:hover img, a.aisle:hover .rv-img.visible img { transform: scale(1.16); }
+@media (max-width: 700px) {
+  .reveal.rv-left { transform: translateX(-70px); }
+  .reveal.rv-right { transform: translateX(70px); }
+  .reveal { transform: translateY(70px) scale(.95); }
+}
+@media (prefers-reduced-motion: reduce) { .reveal { filter: none !important; } .rv-img img { translate: none !important; } * { translate: none !important; } }
