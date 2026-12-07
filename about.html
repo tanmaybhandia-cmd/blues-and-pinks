@@ -10,6 +10,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="stylesheet" href="style.css">
+<style>
+.about-collage{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:460px}
+.about-collage .photo{position:relative;width:auto;height:auto;left:auto;right:auto;top:auto;bottom:auto;border:0}
+.about-collage .a3{display:block;grid-column:1;grid-row:1 / span 2}
+.about-collage .a4{grid-column:2 / span 2;grid-row:1}
+.about-collage .a1{grid-column:2;grid-row:2}
+.about-collage .a2{grid-column:3;grid-row:2}
+@media (max-width:640px){.about-collage{height:380px;gap:8px}}
+</style>
 </head>
 <body>
   
@@ -38,7 +47,8 @@
       <div class="about-collage">
         <div class="photo a1"><img style="object-position:50% 20%" src="1-bnp-pink.jpg" alt="Little girl in a pink ruffled dress" loading="eager"></div>
         <div class="photo a2"><img style="object-position:50% 20%" src="3-bnp-brown.jpg" alt="Little girl in a brown festive dress" loading="eager"></div>
-        <div class="photo a3"><img style="object-position:50% 20%" src="2-bnp-white.jpg" alt="Little girl in a white party dress" loading="eager"></div>
+        <div class="photo a3"><img style="object-position:50% 45%" src="13-store-front.jpg" alt="Blues and Pinks storefront, Jayanagar" loading="eager"></div>
+        <div class="photo a4"><img src="14-store-inside.jpg" alt="Inside the shop, toys and baby gear on shelves" loading="eager"></div>
       </div>
     </div>
   </section>
